@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "database-engine-from-scratch"
+version = "1.0.0"
+description = "Database storage engine from scratch in pure stdlib Python: slotted heap pages with an LRU buffer pool, a B+ tree index with range scans, a write-ahead log with before-images, and transactions with abort-undo and crash recovery by redoing committed work. Fully offline, deterministic, no dependencies."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest==9.2.0"]
+
+[project.scripts]
+dbeng = "dbengine.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
