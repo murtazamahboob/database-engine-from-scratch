@@ -1,0 +1,4 @@
+# Pinned dependencies (verified working with Python 3.10+).
+# Runtime is stdlib-only; the line below is the dev / test dependency.
+# Install with:  pip install -r requirements.txt
+pytest==9.2.0
